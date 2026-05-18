@@ -2,10 +2,9 @@
  * =====================================================
  * PROYECTO CARRITO UVG - VERSION FINAL COMPLETA DEFINITIVA
  * MODO 0: MANUAL (JOYSTICK)
- * MODO 1: EEPROM (GRABACIÓN Y REPRODUCCIÓN)
+ * MODO 1: EEPROM (GRABACIï¿½N Y REPRODUCCIï¿½N)
  * MODO 2: ADAFRUIT IO (CONTROL SERIAL REMOTO)
  * =====================================================
- * Autor: Ruben Granados
  */
 
 #define F_CPU 16000000UL
@@ -86,19 +85,19 @@ int main(void)
 	DDRB |= (1 << DDB2); // D10
 
 	//=========================================
-	// BOTÓN CAMBIO DE MODOS
+	// BOTï¿½N CAMBIO DE MODOS
 	//=========================================
 	DDRD &= ~(1 << DDD2);
 	PORTD |= (1 << PORTD2);
 
 	//=========================================
-	// BOTÓN GRABACIÓN EEPROM
+	// BOTï¿½N GRABACIï¿½N EEPROM
 	//=========================================
 	DDRC &= ~(1 << DDC4);
 	PORTC |= (1 << PORTC4);
 
 	//=========================================
-	// INICIALIZACIÓN
+	// INICIALIZACIï¿½N
 	//=========================================
 	ADC_Init();
 	PWM_Init();
@@ -177,7 +176,7 @@ int main(void)
 			pot_velocidad  = ADC_Read(3);
 
 			//=========================================
-			// DIRECCIÓN
+			// DIRECCIï¿½N
 			//=========================================
 			uint16_t pulso_direccion =
 			2000 + ((uint32_t)joy_direccion * 2500UL / 255UL);
@@ -308,7 +307,7 @@ int main(void)
 				dato_serial = nuevo_dato;
 			}
 
-			// Mantiene la acción basándose en el último comando guardado
+			// Mantiene la acciï¿½n basï¿½ndose en el ï¿½ltimo comando guardado
 			switch(dato_serial)
 			{
 				//=========================================
