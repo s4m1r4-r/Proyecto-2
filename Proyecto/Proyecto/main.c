@@ -1,11 +1,11 @@
 /*
  * =====================================================
- * PROYECTO CARRITO UVG - VERSION FINAL COMPLETA DEFINITIVA
+ * PROYECTO 2- PROGRAMACIÓN DE MICROCONTROLADORES
  * MODO 0: MANUAL (JOYSTICK)
  * MODO 1: EEPROM (GRABACIÓN Y REPRODUCCIÓN)
  * MODO 2: ADAFRUIT IO (CONTROL SERIAL REMOTO)
  * =====================================================
- * Autor: Ruben Granados
+ * Autor: SAMIRA RIVERA
  */
 
 #define F_CPU 16000000UL
